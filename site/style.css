@@ -10,9 +10,9 @@ a{color:inherit}
 .nav nav{display:none;gap:18px}
 .nav nav a{text-decoration:none;color:var(--muted);font-weight:600;font-size:.95rem}
 .nav nav a:hover,.nav nav a:focus-visible{color:var(--yellow)}
-.hero{text-align:center;padding:20px 16px 56px;max-width:980px;margin:0 auto;background:radial-gradient(ellipse at 50% 0%,rgba(122,60,192,.28),transparent 60%)}
+.hero{text-align:center;padding:20px 16px 56px;max-width:980px;margin:0 auto;}
 .hero-logo{width:100%;max-width:760px;margin:0 auto}
-h1{font-size:clamp(2rem,8vw,3.6rem);line-height:1.1;margin:8px 0 12px;font-weight:900}
+h1{text-wrap:balance;font-size:clamp(2rem,8vw,3.6rem);line-height:1.1;margin:8px 0 12px;font-weight:900}
 .grad{background:linear-gradient(90deg,var(--teal),var(--yellow),var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent}
 .sub{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 12px;margin:0 0 26px;font-size:clamp(1rem,3.8vw,1.25rem);font-weight:700;color:var(--text)}
 .sub i{font-style:normal;color:var(--orange)}
